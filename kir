@@ -1,0 +1,99 @@
+# 
+
+Llevar
+
+Claude
+
+en
+
+el
+
+ir
+
+Empieza una idea aquí, termínala donde quieras. Claude lo recuerda todo: desde tu teléfono y tu ordenador hasta la web.
+
+Descarga la aplicación para iOS
+
+[Descarga la aplicación para iOS](https://apps.apple.com/us/app/claude-by-anthropic/id6473753684)Descarga la aplicación para iOS
+
+Descarga la aplicación para Android
+
+[Descarga la aplicación para Android](https://play.google.com/store/apps/details?id=com.anthropic.claude)Descarga la aplicación para Android
+
+### Delega una tarea a tu ordenador.
+
+Sincroniza las aplicaciones de escritorio y móvil. Comparte una tarea desde tu teléfono y Claude podrá empezar a usar Cowork.
+
+### Inicia una tarea de codificación desde tu teléfono.
+
+Usa el control remoto en tu móvil para enviar tareas desde tu teléfono a la interfaz de línea de comandos de Claude Code. Accede a tu entorno de desarrollo local o a tus archivos. 
+
+[Anterior](#)Anterior
+
+[Próximo](#)Próximo
+
+## 
+
+Traer
+
+Claude
+
+a
+
+su
+
+de oficina
+
+Descarga aplicaciones y extensiones adicionales, y descubre qué más puede hacer Claude.
+
+Ver en escritorio
+
+[Ver en escritorio](#)Ver en escritorio
+
+## 
+
+Preguntas frecuentes
+
+### ¿Necesito un plan de pago para usar las aplicaciones de escritorio o móviles?
+
+No. Claude apps are available to all plan types—Free, Pro, Max, Team, and Enterprise. Some features are only available to paid plans.
+
+### ¿Cuál es la diferencia entre la aplicación de escritorio y usar Claude en mi navegador?
+
+The desktop app is always accessible from your dock and includes quick entry for instant access from anywhere in your system. You also get desktop extensions to connect Claude with your local tools and files.
+
+### ¿Puedo usar la misma cuenta en ordenador, web y móvil?
+
+Your conversations, projects, memory, and preferences sync across all devices when you’re signed in. In Claude Cowork, local sessions stay on-device.
+
+### ¿Cómo conecto a Claude con mis herramientas?
+
+Connectors allow Claude to work with tools like your apps and databases. Web-based connectors like Google Drive and Slack work wherever you’re using Claude—web, desktop, or mobile. On mobile, Claude can also connect to device-specific apps like Maps and iMessage. The desktop app also supports desktop extensions, which are locally installed and provide access to your local file systems, browsers, and native applications.
+
+### ¿Cómo funciona Claude Desktop con la extensión de Chrome?
+
+Claude in Chrome is included as a connector and is ready to use when you enable it. Turn it on in any conversation and Claude can navigate, click, and fill forms in your browser from the Desktop app. Start a task without switching windows. Learn more about [Claude in Chrome](http://claude.com/chrome).
+
+### ¿Necesito ambas aplicaciones para usar Cowork?
+
+No. Cowork only runs on the desktop app and works without the mobile app. But to assign tasks to Cowork from your phone, you'll need both.
+
+### ¿Es necesario que mi ordenador esté encendido para que funcione Cowork?
+
+Yes. The desktop app needs to be running for Claude to complete tasks. If your computer is asleep, Claude won't be able to work.
+
+### ¿Puedo usar Claude Code en la aplicación de escritorio?
+
+Yes. Claude Code runs directly in the desktop app. You can preview running servers, review local code changes, and monitor pull request status without leaving the app. Your work moves with you. Bring a CLI conversation into the desktop app with `/desktop`, or continue from the web or your phone. [Learn more about Claude Code](https://claude.com/product/claude-code).
+
+### ¿Cómo puedo implementar la aplicación de escritorio en mi organización?
+
+Claude desktop app supports standard enterprise deployment with MSIX installers (Windows) and PKG installers (Mac). You can control version updates to test and approve on your timeline, get automatic SSO authentication for managed devices, and pre-approve which desktop extensions your team can access.
+
+### ¿Dónde puedo obtener ayuda o información adicional?
+
+[Visit our Help Center](https://support.claude.com/en/) for setup guides, troubleshooting, and system requirements. 
+
+[Prev](#)Prev
+
+[Next](#)Next
